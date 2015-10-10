@@ -2,7 +2,6 @@
 
 - Scaffold Jails modules easily
 - Build your Js project
-- Install modules from Jails-org repository
 
 ## Installing CLI
 
@@ -50,23 +49,6 @@ Saving at: ** assets/js/controllers/product/box.js **
 
 The options available are : `app`, `component`, `controller`, `filter`, `config`, `modules`.
 
-## Installing Repository Modules
-
-You can also get the **Jails-org** components, apps, filters and modules, you can do it easily just by running `install` command.
-
-Like scaffolding, it will take an module type, such as :`app`, `component`, `controller`, and the target file.
-
-In the following example, the command will get the `submitter` component from Repository and install at your **components/** folder.
-
-    jails install component submitter
-
-If you want to install your module in a specific folder:
-
-    jails install component form/submitter
-
-Saving at: **assets/js/components/form/submitter.js**
-
-You can look for modules, components and stuff on [Jails-org]('//github.com/jails-org')
 
 ## Building your Project
 
