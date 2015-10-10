@@ -1,4 +1,4 @@
-# JailsCasts / Getting Started
+# Getting Started 
 
 ## ↳ Hello World ( Portuguese )
 
