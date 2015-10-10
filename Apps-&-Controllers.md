@@ -1,6 +1,3 @@
-
-# Apps
-
 > **Apps** and **Controllers** inherits from a same Common class and they share the same public methods.
 Every methods is executed in the Jails elements context.
 
