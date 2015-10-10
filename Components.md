@@ -1,5 +1,3 @@
-# Components
-
 > Jails Components **lives in their own world**, does not know anything what's happening on **controllers** or **apps** and also doesn't know where he is or if there's other components in the page.
 
 One of the most often architecture mistakes is related to not giving the right responsability for the components. It results in a large peace of code which does not will be reused at all.
