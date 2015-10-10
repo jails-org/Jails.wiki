@@ -19,7 +19,6 @@ There's some modules that can be scaffolded.
 - Apps
 - Components
 - Controllers
-- Filters
 - Config file
 - Modules
 
