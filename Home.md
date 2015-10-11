@@ -28,11 +28,6 @@ App is a main controller, it wraps all the components, views, controllers and is
 
 It's not possible to use view methods like controller does, app is just a mediator for your controllers and components.
 
-<center>
-    <img src="//jails-org.github.io/Jails/assets/images/diagram.png" width="600" />
-</center>
-
-
 ## Component
 
 Component exists in their own world, it doesn't have any relationship with other modules in the page.
