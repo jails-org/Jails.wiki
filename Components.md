@@ -6,16 +6,27 @@ Jails provides a **limited** way to construct a component. Whenever you create a
 
 The only way your component can comunicate with your application is by emmiting an event. Then, other special class can be listening to it and go forward doing whatever you need to do.
 
-## .listen
-Listen for a higher-class module event, such as **controllers** or **apps**.
+---
+## .on
+Delegates a event to the container class. You don't have to append events again when child nodes are refreshed.
 
-    .listen( event_name, callback )
+    .on function( String:event, String:selector, Function:method );
+
+If you want to add event in the same element instead of child nodes, just omit the selector parameter
+
+    .on function( String:event, Function:method );
 
 
 ## .emit
 Emits an event to parents holders
 
     .emit( action, [data] );
+
+## .trigger
+This methods exists only for firing events purposes, when you need to fire `.submit()` events or any other king of event you need to trigger. It accepts the element to trigger and the event name
+
+    .trigger( element, event, [args] );
+
 
 
 ## @annotations
