@@ -24,10 +24,14 @@ Init is automatically called by `Jails`, is really usefull to start your applica
     .init function();
 
 ---
-## .watch
+## .on
 Delegates a event to the container class. You don't have to append events again when child nodes are refreshed.
 
-    .watch function( String:selector, String:event, Function:method );
+    .on function( String:event, String:selector, Function:method );
+
+If you want to add event in the same element instead of child nodes, just omit the selector parameter
+
+    .on function( String:event, Function:method );
 
 
 
