@@ -1,1 +1,0 @@
-[![Getting Started](http://img.youtube.com/vi/06HnigehVu0/0.jpg)](http://www.youtube.com/watch?v=06HnigehVu0)
