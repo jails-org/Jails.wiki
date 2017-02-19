@@ -7,7 +7,10 @@ There are some reasons if you are calling a `.emit` method and no other componen
 #### 1. Mismatching event name ( *Most obvious* )
 Make sure that you are using the same string value in `.on(':myeventname'...)` and `.emit(':myeventname', ...)`. Both should match.
 
-#### 2. Calling `emit()` on `.init()`
+#### 2. Components are not related ( *Less obvious* )
+You can only listen to a child component or if the components lives in the same markup. If the components that you're trying to relate are siblings then use instead `.subscribe()` and `.publish()`.
+
+#### 3. Calling `emit()` on `.init()`
 - Avoid at any cost to call `emit()` inside `.init()` function. That's because a child component is loaded and initialized before his parent component. If you need to listen from a parent component, use the `.get()` method to get a child component and call a public method of that child. A child component always will be ready when a parent component starts, don't worry if that child is removed from the DOM, if a parent component calls a public method of a missing component no exceptions will be raised.
 
 - The same problem may occur if 2 components live in the same markup. The left most component should initialize before the right most component. So, the order matters.
