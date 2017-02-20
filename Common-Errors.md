@@ -18,3 +18,18 @@ You can only listen to a child component or if the components lives in the same 
 ```html
 <div data-component="my-component1 my-component2 my-component3">...</div>
 ```
+
+### Component does not execute a method.
+
+#### 1. Mismatching method name ( *Most obvious* )
+Make sure that you are calling the right method name.
+
+#### 2. Components are not related ( *Less obvious* )
+Components must be in the same markup, or they must be parent/child. In the case of parent and child relationship, just the parent component can call `.get()` to get the child component reference.
+
+#### 3. Calling a public method on `init()`
+This can be a problem only if the components live in the same markup. In the case: `data-component=A B` if component `A` tries to call a method on `B` immediately or using `init()` the method would not be called. Because components are initialized from left to right.
+
+To fix that use `.subscribe()` or `.publish()` instead of change order of components on markup.
+
+
