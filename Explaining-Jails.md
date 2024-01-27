@@ -13,7 +13,7 @@ https://stackblitz.com/@Javiani/collections/jails-organization
 
 <br />
 
-## Island Architecture Driven
+# Island Architecture Driven
 
 The majority of the sites are just static with some content that needs to change / update when user interact with it.
 That's why, Jails focus on making the js code separated from the html, because it just need to mount on specific area and use the html with directives in order to do such optimistic updates.
@@ -27,10 +27,10 @@ That will unlock possibilities since it doesn't require javascript running on se
 
 <br />
 
-## Event Driven
+# Event Driven
 Jails uses some event patterns to solve communication relationship between components and to track user interaction.
 
-### Event Delegation
+## Event Delegation
 The most basic pattern used internally is `Event Delegation` in order to track user interaction with html elements inside a component tree.
 It will improve performance by attatching dom events only to the component element. That also make possible to change inner html elements without having to reattatch events to the new elements in the component tree.
 
@@ -42,7 +42,7 @@ This way, component can react to every not only to native DOM events, but also c
 
 <br />
 
-## State Management & Optimistic Updates
+# State Management & Optimistic Updates
 The most popular way to deal with UI changes is to separate state from UI and use some optimistic algorithm to update the DOM.
 Jails does that and makes it optional. You can use `state` helper function in order to update component html and use a very small set of directives such as: `html-for`, `html-if`, `html-inner`... 
 
@@ -57,7 +57,7 @@ Plus, `html-*` directive can be used to execute javascript expression and replac
 
 <br />
 
-## Static Area & Interoperability
+# Static Area & Interoperability
 The html updates using an optimistic algorithm can restrict you to be able to operate with other libraries that needs to update html dynamically. 
 
 That's why Jails gives you a easy way to bypass the diff algorithm in some area of your component tree, that makes Jails compatible with any other Vanilla Javascript Libraries out there that also does DOM updates like a Slider, Carousel, Lazyload Image library etc.
@@ -70,16 +70,16 @@ It's just a matter of marking a container element with `html-static`property.
 
 <br />
 
-## Component Relationship
+# Component Relationship
 
 The most important part of any component library is how to make communication between them. 
 There are 2 ways to communicate with component using Jails. 
 
-### Parent → Child
+## Parent → Child
 Every state changes on parent will update child components that will receive props from parent by default. 
 **In the vast majority of times that will not be a issue on performance.**
 
-### Siblings Relationship
+## Siblings Relationship
 You can use `publish` and `subscribe` helper functions in order to make communications around your entire system using this simple and powerfull pattern.
 
 <br />
