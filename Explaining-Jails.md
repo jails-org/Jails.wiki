@@ -1,6 +1,6 @@
 
 
-# Explaining Jails
+# Overall
 Jails is a component library that will work in generated html and augment its features. So it will work well on Server Side Rendered, Static Site Generated systems, and very suitable for creating event driven systems and island architecture.
 
 It will mount on a specific dom element, create a snapshot of its html content that can have some directives and will provide you helpers functions to facilitate the use of events, optimistic dom changes and component communication.
