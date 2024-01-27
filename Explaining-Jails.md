@@ -5,6 +5,10 @@ Jails is a component library that will work in generated html and augment its fe
 
 It will mount on a specific dom element, create a snapshot of its html content that can have some directives and will provide you helpers functions to facilitate the use of events, optimistic dom changes and component communication.
 
+There are a showcase to ilustrate some of the features mentioned on this document:
+https://stackblitz.com/@Javiani/collections/jails-organization
+
+
 ---
 
 <br />
@@ -53,7 +57,7 @@ Plus, `html-*` directive can be used to execute javascript expression and replac
 
 <br />
 
-# Static Area & Interoperability
+## Static Area & Interoperability
 The html updates using an optimistic algorithm can restrict you to be able to operate with other libraries that needs to update html dynamically. 
 
 That's why Jails gives you a easy way to bypass the diff algorithm in some area of your component tree, that makes Jails compatible with any other Vanilla Javascript Libraries out there that also does DOM updates like a Slider, Carousel, Lazyload Image library etc.
@@ -66,11 +70,12 @@ It's just a matter of marking a container element with `html-static`property.
 
 <br />
 
-# Component Relationship
+## Component Relationship
 
-The most important part of any component library is how to make communication between them. There are 2 ways to communicate with component using Jails. 
+The most important part of any component library is how to make communication between them. 
+There are 2 ways to communicate with component using Jails. 
 
-### Parent -> Child
+### Parent → Child
 Every state changes on parent will update child components that will receive props from parent by default. 
 **In the vast majority of times that will not be a issue on performance.**
 
@@ -82,3 +87,5 @@ You can use `publish` and `subscribe` helper functions in order to make communic
 <p align="center">
 <img src="https://github.com/jails-org/Jails/assets/567506/da56956d-13fc-423c-b97f-942bdb63d33a" width="400" />
 </p>
+
+<br />
